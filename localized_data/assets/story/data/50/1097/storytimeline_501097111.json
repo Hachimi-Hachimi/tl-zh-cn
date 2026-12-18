@@ -1,613 +1,1065 @@
 {
-  "Title": "Still in...",
-  "TextBlockList": [
-    {
-      "Name": "",
-      "Text": "我与爱如往昔最初三年时光刚结束、\n自己的身体便垮掉了。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "接着便住院检查了好久。\n也许因为脱离工作得到了休息……\n我的身体渐渐地恢复到了以前的状态。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "――至于其中的原因、最后也不了了之。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "但是在我住院期间、\n爱如往昔一次也没有联系过我。",
-      "ChoiceDataList": [
-        "（没有联系是不是因为出了什么事啊……？）",
-        "（没有联系是不是因为出了什么事啊……）"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "我实在在意她的情况、\n一出院便快马加鞭地来到学园。\n然后――",
-      "ChoiceDataList": [
-        "你是……",
-        "你是……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "新宇宙",
-      "Text": "这里是“轨道”的、终点。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "新宇宙",
-      "Text": "爱如往昔、“LOS”。\n她已经……『不在』了。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "骏川缰绳",
-      "Text": "――是的。爱如往昔同学前不久、\n递交了退学申请书。",
-      "ChoiceDataList": [
-        "退、退学……！？"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "骏川缰绳",
-      "Text": "是、是的……作为特雷森学院校方、\n自然是对她进行了挽留――",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "骏川缰绳",
-      "Text": "可她就像一缕烟一样、\n就这么消失不见了……。",
-      "ChoiceDataList": [
-        "怎么会……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "骏川缰绳",
-      "Text": "……果然、训练员您也不清楚这回事呢。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "骏川缰绳",
-      "Text": "不过我们还没有受理她的退学申请。\n希望您能找到她聊聊。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "骏川缰绳",
-      "Text": "但是、要是她一直没有回来的话――",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "爱如往昔她、消失了。\n这一事实令我大受打击……\n头脑混乱之中、我来到了走廊里――",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "新宇宙",
-      "Text": "――给你。",
-      "ChoiceDataList": [
-        "咦！？这是……什么？"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "新宇宙",
-      "Text": "“FLPT”……我都收集起来了。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "新宇宙",
-      "Text": "新宇宙……\n也会为爱如往昔『幸福』、\n祈祷。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "新宇宙",
-      "Text": "把它们拼起来吧。\n拼回爱如往昔的“心”。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "新宇宙递给我的袋子里、\n装的都是被撕碎的信纸碎片。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "也许这能让我找到她。\n这样想着、我绞尽脑汁把它们拼回了一起――",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "致\u3000温柔的你",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "请原谅我无法将这样的信送到你手中。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……我一直以来、\n都是“孤身一人”。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "因为、我就是……\n这样的赛马娘。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "但是、你……\n找到了我。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "也因此、让你遭受了痛苦。\n我知道道歉是没有用的。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "但是还请你相信这一点。\n我一直、都希望你能获得幸福。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "谢谢你。\n今后还请多多保重。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "我会一直",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "――紧握手中的信纸、我立马飞奔而出。\n这个时候干站着也无济于事。\n要尽快找到她才行。",
-      "ChoiceDataList": [
-        "请问、你们……！",
-        "请问、你们……！"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "赛马娘A",
-      "Text": "哇！\n什、什么事……？",
-      "ChoiceDataList": [
-        "最近有看到往昔吗！？"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "赛马娘A",
-      "Text": "……往昔？\n这――谁啊？",
-      "ChoiceDataList": [
-        "……咦？"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "赛马娘B",
-      "Text": "这叫这个名字的吗……？\n唔嗯……。",
-      "ChoiceDataList": [
-        "就是、第二个三后冠的！"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "赛马娘A",
-      "Text": "…………那是、谁来着。\n唔嗯、想不起来啊……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "赛马娘B",
-      "Text": "哎、别管那么多了！\n据说有接下来打算出道走后冠路线的孩子们、\n竞争可激烈了――",
-      "ChoiceDataList": [
-        "（怎么会、假的吧……为什么――）"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "我不禁眼前一黑。\n她的确没有什么存在感。\n但是、不可能这么容易被遗忘的啊……！",
-      "ChoiceDataList": [
-        "（该不会真的、已经从这个世界消――）"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱慕律动",
-      "Text": "爱如往昔同学。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "赛马娘A",
-      "Text": "咦？\n啊、律动同学……！",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱慕律动",
-      "Text": "第二个三后冠赛马娘、\n就叫爱如往昔啊。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱慕律动",
-      "Text": "……为什么你们会、\n忘记那个人啊。",
-      "ChoiceDataList": [
-        "律动……！往昔她……！"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱慕律动",
-      "Text": "我知道。\n但是、我也不清楚那个人现在在哪。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱慕律动",
-      "Text": "……你快去把他找回来吧。",
-      "ChoiceDataList": [
-        "……她该不会、已经不在――"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱慕律动",
-      "Text": "在的。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱慕律动",
-      "Text": "……她在的。\n那个人、一定在某个地方。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱慕律动",
-      "Text": "而且――她在等你。",
-      "ChoiceDataList": [
-        "……！"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱慕律动",
-      "Text": "……帮我告诉那个人。\n再不快点回来的话、\n会被我赶上的。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "爱慕律动说的一点也没错。\n要是我现在就放弃的话……\n恐怕再也见不到她了。",
-      "ChoiceDataList": [
-        "但是、我该去哪――"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "小孩子赛马娘",
-      "Text": "呐、大哥哥。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "小孩子赛马娘",
-      "Text": "呐、大姐姐。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "这时、有个声音在叫我……\n是一个抱着爱如往昔玩偶的年幼赛马娘。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "小孩子赛马娘",
-      "Text": "往昔酱、去哪里了啊？",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "小孩子赛马娘",
-      "Text": "朋友们都说没有这个人。\n可我明明记得啊。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "小孩子赛马娘",
-      "Text": "好想见她……。",
-      "ChoiceDataList": [
-        "……没事的"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "我温柔地摸了摸她的头、然后下定决心。\n绝不能让她就这样消失。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "更重要的是――我想再一次、\n见到爱如往昔。",
-      "ChoiceDataList": [
-        "一定会……找到你的"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "这之后、也不知道过了多久。\n自从我下定决心要把她找出来后、\n逐渐丧失了时间观念――困意再度席卷而来。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "……我早就知道的。\n越是靠近她、\n自己便越会失去人形。",
-      "ChoiceDataList": [
-        "那又如何。我必须去接她……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "日子一天天地、一天天地。\n一天天地一天天地一天天地一天天地一天天地\n一天天地一天天地一天天地过去。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "终于――",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "…………。",
-      "ChoiceDataList": [
-        "往昔……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……！！",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "训练员……！？",
-      "ChoiceDataList": [
-        "抱歉、这次……让你久等了"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……。",
-      "ChoiceDataList": [
-        "回去吧、往昔……我们一起"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……呜！\n那……不行的……！",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "这次……\n你肯定、不能平安无事。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "肯定有感觉到的吧？\n进一步地蜕变……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "缓慢交融的血……\n在分离一次后会变得稀薄。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "要是再度注入的话――\n无法承受比以往还要浓烈的血的、容器会……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "分崩离析。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "而且……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "我已经……\n不再是我了。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "那里……我已经不能回去了……。",
-      "ChoiceDataList": [
-        "那么、我也留在这里",
-        "那么、我也留在这里"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "啊……。你……为什么……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "要做到、这种地步……。",
-      "ChoiceDataList": [
-        "我说过了吧、要保护你的",
-        "我说过了吧、要保护你的"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "『――不论发生什么、这次我一定会保护好你』",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "――――",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "只是……\n因为、这个吗……？",
-      "ChoiceDataList": [
-        "而且、我也……只是、想要见到你",
-        "而且、我也……只是、想要见到你"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "训练员……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "我朝爱如往昔伸出手。\n她已经不再是、孤身一人了。\n即使是现在……――",
-      "ChoiceDataList": [
-        "――我的想法也依然不变"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……呜。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……太狡猾了。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "你真的……好狡猾……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "我也……\n想要保护你啊……！",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "我也……\n希望你能幸福……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……但是。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "我其实……。\n一直……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "一直……在等你。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "一直……想见你。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "一直想要陪在你的身边……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……我也。\n我的……想法也依然不变。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "我爱你――一如往昔。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    }
-  ]
+    "title": "Still in...",
+    "text_block_list": [
+        {
+            "name": " ",
+            "text": "我与爱如往昔最初都三年时光刚结束，\n自己的身体便垮掉了。"
+        },
+        {
+            "name": " ",
+            "text": "接着便住院检查了好久。\n也许因为脱离工作得到了休息……\n我的身体慢慢地恢复到了以前的状态。"
+        },
+        {
+            "name": " ",
+            "text": "――至于变成这样的原因，最后也不了了之。"
+        },
+        {
+            "name": " ",
+            "text": "而且在住院期间，\n爱如往昔一次也没有联系过我。",
+            "choice_data_list": [
+                "（没有联系是不是因为出了什么事啊……？）",
+                "（没有联系是不是因为出了什么事啊……？）"
+            ]
+        },
+        {
+            "name": " ",
+            "text": "我很在意她的情况，\n一出院便快马加鞭地来到学园。\n然后―",
+            "choice_data_list": [
+                "你是……",
+                "你是……"
+            ]
+        },
+        {
+            "name": "新宇宙",
+            "text": "这里是“轨道”的、终点。"
+        },
+        {
+            "name": "新宇宙",
+            "text": "爱如往昔、“LOS”。\n她已经……『不在』了。"
+        },
+        {
+            "name": "骏川手纲",
+            "text": "――是的。爱如往昔同学前不久，\n递交了退学申请书。",
+            "choice_data_list": [
+                "退、退学……！？"
+            ]
+        },
+        {
+            "name": "骏川手纲",
+            "text": "是、是的……作为特雷森学院校方，\n自然是对她进行了挽留――"
+        },
+        {
+            "name": "骏川手纲",
+            "text": "可她就像一缕烟一样，\n就这么消失不见了……。",
+            "choice_data_list": [
+                "怎么会……"
+            ]
+        },
+        {
+            "name": "骏川手纲",
+            "text": "……果然，\n训练员您也不清楚这回事呢。"
+        },
+        {
+            "name": "骏川手纲",
+            "text": "不过我们还没有受理她的退学申请。\n希望您能找到她谈谈。"
+        },
+        {
+            "name": "骏川手纲",
+            "text": "但是，要是她一直没有回来的话――"
+        },
+        {
+            "name": " ",
+            "text": "爱如往昔她，消失了。\n这一事实令我大受打击……\n在头脑混乱之际，我来到了走廊里――"
+        },
+        {
+            "name": "新宇宙",
+            "text": "――给你。",
+            "choice_data_list": [
+                "诶！？这……这是什么？"
+            ]
+        },
+        {
+            "name": "新宇宙",
+            "text": "“FLPT（Farewell Present？）”\n……我都收集起来了。"
+        },
+        {
+            "name": "新宇宙",
+            "text": "新宇宙……\n也会为爱如往昔『幸福』祈福。"
+        },
+        {
+            "name": "新宇宙",
+            "text": "把它们拼起来吧。\n拼凑出爱如往昔的“心”。"
+        },
+        {
+            "name": " ",
+            "text": "新宇宙递给我的袋子里，\n装的都是被撕碎的信纸碎片。"
+        },
+        {
+            "name": " ",
+            "text": "也许它们能让我找到她。\n这样想着，我绞尽脑汁把它们拼回了一起――"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "致　温柔的您"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "请原谅我无法将这样的信送到您手中。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……一直以来，\n我都是“孤身一人”。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "毕竟，我……\n正如您所知，是那样的女孩子。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "但、是您……\n找到了我。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "也因此，害您遭受了痛苦。\n我知道道歉是没有用的"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "不过还请您相信这一点。\n我一直，都希望您能获得幸福。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "谢谢您。\n今后还请多多保重。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "我会、一直"
+        },
+        {
+            "name": " ",
+            "text": "――紧握手中的信纸，我立马飞奔而出。\n这个时候干站着也无济于事。\n要尽快找到她才行。",
+            "choice_data_list": [
+                "呐、你们……！",
+                "呐、你们……！"
+            ]
+        },
+        {
+            "name": "赛马娘A",
+            "text": "哇！\n什、什么事……？",
+            "choice_data_list": [
+                "有看到爱如往昔吗！？"
+            ]
+        },
+        {
+            "name": "赛马娘A",
+            "text": "……往昔？\n咦――那是谁？",
+            "choice_data_list": [
+                "……诶？"
+            ]
+        },
+        {
+            "name": "赛马娘B",
+            "text": "有叫这个的孩子吗……？\n唔嗯……。",
+            "choice_data_list": [
+                "就是、第二个三后冠的那个！"
+            ]
+        },
+        {
+            "name": "赛马娘A",
+            "text": "…………那是，谁来着。\n唔嗯，想不起来啊……。"
+        },
+        {
+            "name": "赛马娘B",
+            "text": "哎、别管那么多了！\n据说之后有打算出道走后冠路线的孩子们，\n竞争可激烈了――",
+            "choice_data_list": [
+                "（怎么会、假的吧……为什么――）"
+            ]
+        },
+        {
+            "name": " ",
+            "text": "我不禁眼前一黑。\n她的确没有什么存在感。\n但是、不可能这么容易被遗忘的啊……！",
+            "choice_data_list": [
+                "（她该不会真的，已经从这个世界消――）"
+            ]
+        },
+        {
+            "name": "爱慕律动",
+            "text": "爱如往昔同学。"
+        },
+        {
+            "name": "赛马娘A",
+            "text": "咦？\n啊、律动同学……！"
+        },
+        {
+            "name": "爱慕律动",
+            "text": "第二个三后冠赛马娘，\n就叫爱如往昔啊。"
+        },
+        {
+            "name": "爱慕律动",
+            "text": "……为什么你们会，\n忘记那个人啊。",
+            "choice_data_list": [
+                "律动……！往昔她……！"
+            ]
+        },
+        {
+            "name": "爱慕律动",
+            "text": "我知道。\n但是，我也不清楚那个人现在在哪。"
+        },
+        {
+            "name": "爱慕律动",
+            "text": "……你快去把她找回来吧。",
+            "choice_data_list": [
+                "……她该不会、已经不――"
+            ]
+        },
+        {
+            "name": "爱慕律动",
+            "text": "在的。"
+        },
+        {
+            "name": "爱慕律动",
+            "text": "……她在的。\n那个人，绝对就在某个地方。"
+        },
+        {
+            "name": "爱慕律动",
+            "text": "而且――她就在那里等着你。",
+            "choice_data_list": [
+                "……！"
+            ]
+        },
+        {
+            "name": "爱慕律动",
+            "text": "……帮我告诉那个人。\n再不快点回来的话，会被我赶上的。"
+        },
+        {
+            "name": " ",
+            "text": "爱慕律动说的一点也没错。\n要是我现在就放弃的话……\n恐怕再也见不到她了。",
+            "choice_data_list": [
+                "但是、我该去哪――"
+            ]
+        },
+        {
+            "name": "年幼的赛马娘",
+            "text": "呐、大哥哥。"
+        },
+        {
+            "name": "年幼的赛马娘",
+            "text": "呐、大姐姐。"
+        },
+        {
+            "name": " ",
+            "text": "这时，有个声音在叫我……\n那是一位抱着爱如往昔玩偶的年幼赛马娘。"
+        },
+        {
+            "name": "年幼的赛马娘",
+            "text": "往昔酱，去哪里了呀？"
+        },
+        {
+            "name": "年幼的赛马娘",
+            "text": "朋友们都说没有这个人。\n可我明明记得呀。"
+        },
+        {
+            "name": "年幼的赛马娘",
+            "text": "好想见她……。",
+            "choice_data_list": [
+                "……没事的"
+            ]
+        },
+        {
+            "name": " ",
+            "text": "我温柔地摸了摸她的头，然后下定决心。\n绝不能让她就这样消失。"
+        },
+        {
+            "name": " ",
+            "text": "更重要的是――我想再一次，\n见到爱如往昔。",
+            "choice_data_list": [
+                "我一定会……找到她的"
+            ]
+        },
+        {
+            "name": " ",
+            "text": "那之后也不知道过了多久。\n自从我下定决心要把她找出来之后，\n时间观念逐渐变得模糊――困意再度席卷而来。"
+        },
+        {
+            "name": " ",
+            "text": "……我早就知道的。\n越是靠近她，自己便越会失去人形。",
+            "choice_data_list": [
+                "那又如何。我必须去接她……"
+            ]
+        },
+        {
+            "name": " ",
+            "text": "日子一天天的、一天天的。\n一天天的一天天的一天天的一天天的一天天的\n一天天的一天天的一天天的一天天的过去。"
+        },
+        {
+            "name": " ",
+            "text": "然后――"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "…………。",
+            "choice_data_list": [
+                "往昔……"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……啊！！"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "训练员先生……！？",
+            "choice_data_list": [
+                "抱歉，这次……让你久等了啊"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……唔。",
+            "choice_data_list": [
+                "回去吧，往昔……我们一起回去吧"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……呜！\n我……做不到……！"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "这次……\n您一定，不能平安无事的。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "您肯定有感觉到的吧？\n进一步地蜕变……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "缓慢交融的血……\n在分离一次后会变得稀薄。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "要是再度注入的话――\n无法承受比以往还要浓烈的血的、容器会……"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "分崩离析。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "而且……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "我已经……\n不再是我了。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "那里……我已经不能回去了……。",
+            "choice_data_list": [
+                "那么，我也留在这里",
+                "那么，我也留在这里"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……唔。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "啊……您……\n为什么……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "要做到，这种地步……。",
+            "choice_data_list": [
+                "我说过的吧，要保护你的",
+                "我说过的吧，要保护你的"
+            ]
+        },
+        {
+            "name": " ",
+            "text": "『――无论发生什么，这次我一定会保护好你』"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "――――"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "只是……\n因为，这个吗……？",
+            "choice_data_list": [
+                "而且，我也……只是、想要见到你",
+                "而且，我也……只是、想要见到你"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "训练员先生……。"
+        },
+        {
+            "name": " ",
+            "text": "我朝爱如往昔伸出手。\n她已经不再是孤身一人了。\n即使是现在……――",
+            "choice_data_list": [
+                "――我的心意也依然不变"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……啊。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……好狡猾。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "您真的……太狡猾了……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "我也……\n想要守护您啊……！"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "我也……\n希望您能幸福……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……但是。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "其实……。\n我一直……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "一直……在等您。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "一直……想见到您。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "一直，想要陪在您身旁……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……我也是。\n我的心意也……一直没有变。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "我爱您――一如往昔。"
+        }
+    ],
+    "Title": "Still in...",
+    "TextBlockList": [
+        {
+            "Name": "",
+            "Text": "我与爱如往昔最初三年时光刚结束、\n自己的身体便垮掉了。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "接着便住院检查了好久。\n也许因为脱离工作得到了休息……\n我的身体渐渐地恢复到了以前的状态。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "――至于其中的原因、最后也不了了之。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "但是在我住院期间、\n爱如往昔一次也没有联系过我。",
+            "ChoiceDataList": [
+                "（没有联系是不是因为出了什么事啊……？）",
+                "（没有联系是不是因为出了什么事啊……）"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "我实在在意她的情况、\n一出院便快马加鞭地来到学园。\n然后――",
+            "ChoiceDataList": [
+                "你是……",
+                "你是……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "新宇宙",
+            "Text": "这里是“轨道”的、终点。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "新宇宙",
+            "Text": "爱如往昔、“LOS”。\n她已经……『不在』了。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "骏川缰绳",
+            "Text": "――是的。爱如往昔同学前不久、\n递交了退学申请书。",
+            "ChoiceDataList": [
+                "退、退学……！？"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "骏川缰绳",
+            "Text": "是、是的……作为特雷森学院校方、\n自然是对她进行了挽留――",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "骏川缰绳",
+            "Text": "可她就像一缕烟一样、\n就这么消失不见了……。",
+            "ChoiceDataList": [
+                "怎么会……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "骏川缰绳",
+            "Text": "……果然、训练员您也不清楚这回事呢。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "骏川缰绳",
+            "Text": "不过我们还没有受理她的退学申请。\n希望您能找到她聊聊。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "骏川缰绳",
+            "Text": "但是、要是她一直没有回来的话――",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "爱如往昔她、消失了。\n这一事实令我大受打击……\n头脑混乱之中、我来到了走廊里――",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "新宇宙",
+            "Text": "――给你。",
+            "ChoiceDataList": [
+                "咦！？这是……什么？"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "新宇宙",
+            "Text": "“FLPT”……我都收集起来了。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "新宇宙",
+            "Text": "新宇宙……\n也会为爱如往昔『幸福』、\n祈祷。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "新宇宙",
+            "Text": "把它们拼起来吧。\n拼回爱如往昔的“心”。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "新宇宙递给我的袋子里、\n装的都是被撕碎的信纸碎片。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "也许这能让我找到她。\n这样想着、我绞尽脑汁把它们拼回了一起――",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "致　温柔的你",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "请原谅我无法将这样的信送到你手中。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……我一直以来、\n都是“孤身一人”。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "因为、我就是……\n这样的赛马娘。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "但是、你……\n找到了我。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "也因此、让你遭受了痛苦。\n我知道道歉是没有用的。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "但是还请你相信这一点。\n我一直、都希望你能获得幸福。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "谢谢你。\n今后还请多多保重。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "我会一直",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "――紧握手中的信纸、我立马飞奔而出。\n这个时候干站着也无济于事。\n要尽快找到她才行。",
+            "ChoiceDataList": [
+                "请问、你们……！",
+                "请问、你们……！"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "赛马娘A",
+            "Text": "哇！\n什、什么事……？",
+            "ChoiceDataList": [
+                "最近有看到往昔吗！？"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "赛马娘A",
+            "Text": "……往昔？\n这――谁啊？",
+            "ChoiceDataList": [
+                "……咦？"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "赛马娘B",
+            "Text": "这叫这个名字的吗……？\n唔嗯……。",
+            "ChoiceDataList": [
+                "就是、第二个三后冠的！"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "赛马娘A",
+            "Text": "…………那是、谁来着。\n唔嗯、想不起来啊……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "赛马娘B",
+            "Text": "哎、别管那么多了！\n据说有接下来打算出道走后冠路线的孩子们、\n竞争可激烈了――",
+            "ChoiceDataList": [
+                "（怎么会、假的吧……为什么――）"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "我不禁眼前一黑。\n她的确没有什么存在感。\n但是、不可能这么容易被遗忘的啊……！",
+            "ChoiceDataList": [
+                "（该不会真的、已经从这个世界消――）"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱慕律动",
+            "Text": "爱如往昔同学。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "赛马娘A",
+            "Text": "咦？\n啊、律动同学……！",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱慕律动",
+            "Text": "第二个三后冠赛马娘、\n就叫爱如往昔啊。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱慕律动",
+            "Text": "……为什么你们会、\n忘记那个人啊。",
+            "ChoiceDataList": [
+                "律动……！往昔她……！"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱慕律动",
+            "Text": "我知道。\n但是、我也不清楚那个人现在在哪。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱慕律动",
+            "Text": "……你快去把他找回来吧。",
+            "ChoiceDataList": [
+                "……她该不会、已经不在――"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱慕律动",
+            "Text": "在的。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱慕律动",
+            "Text": "……她在的。\n那个人、一定在某个地方。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱慕律动",
+            "Text": "而且――她在等你。",
+            "ChoiceDataList": [
+                "……！"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱慕律动",
+            "Text": "……帮我告诉那个人。\n再不快点回来的话、\n会被我赶上的。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "爱慕律动说的一点也没错。\n要是我现在就放弃的话……\n恐怕再也见不到她了。",
+            "ChoiceDataList": [
+                "但是、我该去哪――"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "小孩子赛马娘",
+            "Text": "呐、大哥哥。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "小孩子赛马娘",
+            "Text": "呐、大姐姐。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "这时、有个声音在叫我……\n是一个抱着爱如往昔玩偶的年幼赛马娘。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "小孩子赛马娘",
+            "Text": "往昔酱、去哪里了啊？",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "小孩子赛马娘",
+            "Text": "朋友们都说没有这个人。\n可我明明记得啊。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "小孩子赛马娘",
+            "Text": "好想见她……。",
+            "ChoiceDataList": [
+                "……没事的"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "我温柔地摸了摸她的头、然后下定决心。\n绝不能让她就这样消失。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "更重要的是――我想再一次、\n见到爱如往昔。",
+            "ChoiceDataList": [
+                "一定会……找到你的"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "这之后、也不知道过了多久。\n自从我下定决心要把她找出来后、\n逐渐丧失了时间观念――困意再度席卷而来。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "……我早就知道的。\n越是靠近她、\n自己便越会失去人形。",
+            "ChoiceDataList": [
+                "那又如何。我必须去接她……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "日子一天天地、一天天地。\n一天天地一天天地一天天地一天天地一天天地\n一天天地一天天地一天天地过去。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "终于――",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "…………。",
+            "ChoiceDataList": [
+                "往昔……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……！！",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "训练员……！？",
+            "ChoiceDataList": [
+                "抱歉、这次……让你久等了"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……。",
+            "ChoiceDataList": [
+                "回去吧、往昔……我们一起"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……呜！\n那……不行的……！",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "这次……\n你肯定、不能平安无事。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "肯定有感觉到的吧？\n进一步地蜕变……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "缓慢交融的血……\n在分离一次后会变得稀薄。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "要是再度注入的话――\n无法承受比以往还要浓烈的血的、容器会……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "分崩离析。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "而且……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "我已经……\n不再是我了。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "那里……我已经不能回去了……。",
+            "ChoiceDataList": [
+                "那么、我也留在这里",
+                "那么、我也留在这里"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "啊……。你……为什么……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "要做到、这种地步……。",
+            "ChoiceDataList": [
+                "我说过了吧、要保护你的",
+                "我说过了吧、要保护你的"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "『――不论发生什么、这次我一定会保护好你』",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "――――",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "只是……\n因为、这个吗……？",
+            "ChoiceDataList": [
+                "而且、我也……只是、想要见到你",
+                "而且、我也……只是、想要见到你"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "训练员……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "我朝爱如往昔伸出手。\n她已经不再是、孤身一人了。\n即使是现在……――",
+            "ChoiceDataList": [
+                "――我的想法也依然不变"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……呜。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……太狡猾了。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "你真的……好狡猾……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "我也……\n想要保护你啊……！",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "我也……\n希望你能幸福……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……但是。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "我其实……。\n一直……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "一直……在等你。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "一直……想见你。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "一直想要陪在你的身边……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……我也。\n我的……想法也依然不变。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "我爱你――一如往昔。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        }
+    ]
 }
