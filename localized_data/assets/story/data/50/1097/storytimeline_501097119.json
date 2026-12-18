@@ -1,303 +1,227 @@
 {
-  "Title": "Spiraling Madness",
-  "TextBlockList": [
-    {
-      "Name": "",
-      "Text": "――雨止不住地下。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "从几天前开始便一直在下雨。\n敲打屋顶的雨声一直\n……在耳朵深处回响。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "断断续续地……断断续续地……。\n那声音阻碍了思考、\n堵塞皮肤的湿气令感官迟钝……。",
-      "ChoiceDataList": [
-        "（啊啊……喘不过气……）"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "――训练员先生。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "训练清单上的项目全都完成了。",
-      "ChoiceDataList": [
-        "……啊、嗯嗯……辛苦了",
-        "……啊、嗯嗯……辛苦了"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "不知不觉间、体育馆里只剩下我们两人了。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "这之后、该做些什么好呢。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "还剩下一些时间但是……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "爱如往昔的表情表现出些许的疲劳。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "恐怕不单单是训练带来的吧。\n在这样的雨天里、所有的赛马娘都显得闷闷不乐。\n所以这时候就该――",
-      "ChoiceDataList": [
-        "今天就到这里吧",
-        "还要研究下比赛吗？",
-        "别勉强自己、休息吧"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "――不。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "不\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000又\u3000\u3000\u3000\u3000\u3000\u3000寸",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……训练员先生？",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "那个、\n训练员先生怎么了……？",
-      "ChoiceDataList": [
-        "啊、啊啊……不好意思",
-        "啊、啊啊……不好意思"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "我摇了摇头。怎么看、我的脑子都不算清醒……。\n在思考模糊的情况下、我拼命编织着话语。",
-      "ChoiceDataList": [
-        "今天就到这里吧",
-        "还要研究下比赛吗？",
-        "别勉强自己、休息吧",
-        "我们到教室里学习吧",
-        "\u3000\u3000\u3000\u3000\u3000继\u3000\u3000\u3000续\u3000\u3000\u3000\u3000\u3000\u3000跑"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "不。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "不\u3000\u3000\u3000\u3000\u3000\u3000\u3000又\n\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000寸",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "咦……。",
-      "ChoiceDataList": [
-        "――――――――"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……我明白了。\n再稍微、追加点训练吧。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "哈啊……哈啊……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "训练员先生……\n我跑完了……。",
-      "ChoiceDataList": [
-        "辛苦了"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "爱如往昔现在非常疲惫。\n再不让她休息的话、会影响到明天的状态。\n所以――",
-      "ChoiceDataList": [
-        "\u3000\u3000继\u3000\u3000\u3000续\u3000\u3000足\u3000\u3000\u3000包",
-        "\u3000\u3000继\u3000\u3000\u3000续\u3000\u3000足\u3000\u3000\u3000包"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……！？",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……我、明白了……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "哈啊……哈……啊……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "训练……员……。",
-      "ChoiceDataList": [
-        "（往昔……颤颤巍巍的）"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "爱如往昔已经到了极限。\n不能再继续跑下去了。\n所以――",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "不\u3000许\u3000\u3000停\u3000！！",
-      "ChoiceDataList": [
-        "啊……往、昔……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……我、没事的……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "我、没关系的……\n再……加把、劲……。",
-      "ChoiceDataList": [
-        "往、昔……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "所以……请不要、再忍耐了。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "――请告诉我、\n你的……真实的想法。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "这时候――突然间、雨声停了。",
-      "ChoiceDataList": [
-        "……不是的！！！！"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……？",
-      "ChoiceDataList": [
-        "对不起、今天还是算了吧……！"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "爱如往昔已经疲惫不堪了。\n不能再承受更多的负荷了……\n这才是此时应该做出的正确判断。",
-      "ChoiceDataList": [
-        "对不起、我……变得有点怪……",
-        "对不起、我……变得有点怪……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "我没事的。\n所以、请不要责怪自己。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "我这样、\n就应该……能变得更强了。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "而且、是因为这场雨……\n害训练员先生的思维被打乱\n……这并不奇怪。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "我们回去吧。\n……回去换衣服吧。",
-      "ChoiceDataList": [
-        "（……是因为下雨、吗）"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "――真的吗？",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "不经意地、我抬头看向天花板。\n雨已经完全停了、透过窗户――",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "――瞥见一轮赤红的满月高挂夜空。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    }
-  ]
+    "title": "Spiraling Madness",
+    "text_block_list": [
+        {
+            "name": " ",
+            "text": "――雨不停地下。"
+        },
+        {
+            "name": " ",
+            "text": "降雨已经持续了数日。  \n敲击屋顶的雨声，  \n始终……在耳畔深处回响。"
+        },
+        {
+            "name": " ",
+            "text": "断断续续地……持续不断地……  \n这声响扰乱思绪，弥漫的湿气  \n令肌肤的感知渐趋迟钝……",
+            "choice_data_list": [
+                "（啊……喘不过气……）"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "――训练员先生。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "训练计划，\n已经全部完成了。",
+            "choice_data_list": [
+                "……啊……辛苦了",
+                "……嗯……辛苦了"
+            ]
+        },
+        {
+            "name": " ",
+            "text": "回过神来时，体育馆里只剩下我们两人。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "这之后，有何安排？"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "虽然，\n……还有一些时间。"
+        },
+        {
+            "name": " ",
+            "text": "爱如往昔的脸上显露出一丝疲惫。"
+        },
+        {
+            "name": " ",
+            "text": "恐怕不仅是训练带来的疲惫。  \n在这场雨中，每位赛马娘都面带愁容。  \n此刻应当――",
+            "choice_data_list": [
+                "不要勉强好好休息"
+            ]
+        },
+        {
+            "name": " ",
+            "text": "――不。"
+        },
+        {
+            "name": " ",
+            "text": "不　　　　　　　　　　　又　　　　　　寸"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……训练员先生？"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "那个，\n您怎么了……？",
+            "choice_data_list": [
+                "啊、啊……抱歉",
+                "呜、嗯……抱歉"
+            ]
+        },
+        {
+            "name": " ",
+            "text": "我摇了摇头。无论如何都无法集中精神……。\n在思绪朦胧中拼命搜寻着话语。",
+            "choice_data_list": [
+                "今天就到这里吧",
+                "我们去研究下比赛啊？",
+                "别勉强自己好好休息吧",
+                "要不改去理论学习吧",
+                "　　　　　继　　　续　　　　　　跑"
+            ]
+        },
+        {
+            "name": " ",
+            "text": "不。"
+        },
+        {
+            "name": " ",
+            "text": "不　　　　　　　又\n　　　　　　　　　　　　　寸"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "诶……。",
+            "choice_data_list": [
+                "――――――――"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……明白了。  \n再继续努力一会儿吧。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "哈啊……哈啊……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "训练员先生……  \n已经结束了……。"
+        },
+        {
+            "name": " ",
+            "text": "爱如往昔已疲惫不堪。  \n若不让她休息，恐怕会影响明天的状态。  \n所以——",
+            "choice_data_list": [
+                "　　继　　　续　　足　　　包",
+                "　　继　　　续　　足　　　包"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……！？"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……我、知道了……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "哈啊……哈……啊……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "训练员……先……。",
+            "choice_data_list": [
+                "（往昔……已经疲惫不堪了）"
+            ]
+        },
+        {
+            "name": " ",
+            "text": "爱如往昔已到达极限。  \n绝不能让她继续下去了。  \n所以——"
+        },
+        {
+            "name": " ",
+            "text": "不　许　　停　！！",
+            "choice_data_list": [
+                "啊……往、昔……"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……我没事的……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "我没关系的……\n还能……更加努力……。",
+            "choice_data_list": [
+                "往、昔……"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "所以……请不要忍耐了。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "——请让我听到，\n您真实的心声……。"
+        },
+        {
+            "name": " ",
+            "text": "就在那时――雨声骤然停歇。",
+            "choice_data_list": [
+                "……不对！！！！"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……？",
+            "choice_data_list": [
+                "抱歉，果然今天还是先结束吧……！"
+            ]
+        },
+        {
+            "name": " ",
+            "text": "爱如往昔已精疲力竭。  \n不能再施加更多负担了……  \n这才是此刻应做出的正确判断。",
+            "choice_data_list": [
+                "抱歉，我……刚才不知道怎么了……",
+                "抱歉，我……刚才不知道怎么了……"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "我没事的。  \n还请您不要如此自责。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "想必经历这些，  \n我又能……变得更强一些。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "况且，正值这样的雨天……  \n训练员先生的、\n思绪会紊乱也……不奇怪。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "我们回去吧。\n……我去换身衣服。",
+            "choice_data_list": [
+                "（……是雨的缘故、吗）"
+            ]
+        },
+        {
+            "name": " ",
+            "text": "――真的吗？"
+        },
+        {
+            "name": " ",
+            "text": "我蓦然抬头望向天花板。  \n雨已完全停歇，窗外——"
+        },
+        {
+            "name": " ",
+            "text": "――赤红的满月，正悄然窥视着我们。"
+        }
+    ]
 }

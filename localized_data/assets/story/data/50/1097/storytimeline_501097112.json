@@ -1,352 +1,616 @@
 {
-  "Title": "温泉旅行",
-  "TextBlockList": [
-    {
-      "Name": "爱如往昔",
-      "Text": "训练员。\n……你还记得吗？",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "之前、抽奖的时候……\n我们抽到了『温泉旅行券』。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "当时你没给出的答复……\n现在、能告诉我吗？",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "――现在是什么时候、什么时候是现在。\n我早已分不清。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "但有一件事情能够确认……\n爱如往昔她、就在这里。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "――训练员。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "你没事吧？",
-      "ChoiceDataList": [
-        "……这里是……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "大巴就快到了。\n请再稍微等一下。",
-      "ChoiceDataList": [
-        "――我做了一个梦……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……啊啦。\n梦到了什么呢？",
-      "ChoiceDataList": [
-        "梦到了……和你邂逅的时候……",
-        "梦到了……和你邂逅的时候……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "…………。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "梦里的我、\n是什么样子的啊？",
-      "ChoiceDataList": [
-        "非常的……可怕……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……――",
-      "ChoiceDataList": [
-        "但是――又那么的……美丽……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……训练员。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "――在模糊的意识中、记忆变得朦胧。\n但是、无论是哪段回忆……都是那么的、\n震撼、刺激……让我心中、充满了幸福。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "但是……唯有一件事――",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "我、今后……\n还要参赛。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "现在回想起来……倘若、那个时候、\n在她打算完全释放本能、\n继续跑下去的那个时候――",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "选择了另一条道路的话――",
-      "ChoiceDataList": [
-        "你说、往昔……你……――",
-        "你说、往昔……你……――"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……那个……你。就是……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……不、这样就好。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……没事的。\n请好好地、休息吧……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "就是这里、训练员。\n……我们到了。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "请充分地、\n好好地犒劳下自己吧……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "入浴中……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "――回过神来、我已来到房间里。\n身着浴衣的爱如往昔就站在身旁……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "啊、训练员……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "现在感觉如何？",
-      "ChoiceDataList": [
-        "感觉……好累……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……毕竟这趟旅途很漫长啊。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "我现在给你打开窗户吧。\n今晚的星星可漂亮啦……――",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "你看……\n怎么样？",
-      "ChoiceDataList": [
-        "朦朦胧胧的……不太看得清……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……呜。\n……非常、漂亮哦。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "就像是在看我奔跑时的、\n你的目光一样闪亮……。",
-      "ChoiceDataList": [
-        "呐、往昔……",
-        "呐、往昔……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "什么事？",
-      "ChoiceDataList": [
-        "下一场……你打算参加哪个比赛？"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……！",
-      "ChoiceDataList": [
-        "爱如往昔……应该得到更多的爱……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "我想让她的轨迹、更长久地延续下去。\n我想让她的名字、为更多的人所知。\n然后――",
-      "ChoiceDataList": [
-        "我想和你……跑遍天涯海角……",
-        "我想和你……跑遍天涯海角……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "…………。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……呐、训练员。\n你刚才想问我的问题是什么。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "我……什么？",
-      "ChoiceDataList": [
-        "……你、选择了“这里”……",
-        "……你、选择了“这里”……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……是的。",
-      "ChoiceDataList": [
-        "幸福吗？"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……。",
-      "ChoiceDataList": [
-        "我一直……一直都很幸福啊",
-        "我一直……一直都很幸福啊"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "训练员。\n……我来帮你弄干头发吧。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "请过来、这边……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "――困意开始席卷而来。\n界限开始变得暧昧……。",
-      "ChoiceDataList": [
-        "往昔……你……",
-        "往昔……你……"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "――这时候。\n我的脸颊上、感到一丝冰凉。",
-      "ChoiceDataList": [
-        "往昔……？"
-      ],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "……呜、……不好意思。\n头发、有点……难干。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "是的。\n我非常……非常地、幸福。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "而且――从今往后。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "无论是以何种形式、\n我都会……陪在你的身旁。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "爱如往昔",
-      "Text": "我很幸福。真的……\n――非常幸福……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    },
-    {
-      "Name": "",
-      "Text": "那一刻、\n我感受到了与爱如往昔之间\n无可替代的羁绊……。",
-      "ChoiceDataList": [],
-      "ColorTextInfoList": []
-    }
-  ]
+    "title": "温泉旅行",
+    "text_block_list": [
+        {
+            "name": "爱如往昔",
+            "text": "训练员先生。\n……您还记得吗？"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "以前，抽奖的时候……\n我们抽到了『温泉旅行券』。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "当时您没有给出的答复……\n现在……可以告诉我吗？"
+        },
+        {
+            "name": " ",
+            "text": "――此刻为何时，何时方此刻。\n我早已忘却。"
+        },
+        {
+            "name": " ",
+            "text": "唯一能够确定的是……\n爱如往昔，就在这里。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "――训练员先生。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "您还好吗？",
+            "choice_data_list": [
+                "……这里是……"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "大巴就快到了。\n请再稍微等一下。",
+            "choice_data_list": [
+                "――我，做了一个梦……"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……啊啦。\n您梦到了什么呢？",
+            "choice_data_list": [
+                "我梦到了……和你邂逅的时候……",
+                "我梦到了……和你邂逅的时候……"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "…………。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "您梦中的我，\n是什么样子的呢？",
+            "choice_data_list": [
+                "非常的……可怕……"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……――",
+            "choice_data_list": [
+                "但是――又一直都……那么美丽……"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……训练员先生。"
+        },
+        {
+            "name": "  ",
+            "text": "――在模糊的意识中，记忆变得朦胧。\n可无论攫取哪段回忆……都是那么的震撼、\n那么的刺激……让我心中充满了幸福。"
+        },
+        {
+            "name": " ",
+            "text": "但是……唯有一件事――"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "我今后……\n也会继续参加比赛。"
+        },
+        {
+            "name": " ",
+            "text": "现在回想起来……倘若在那个时候，\n在她决定不再压抑本能、释放一切，\n继续奔跑下去的那个时候――"
+        },
+        {
+            "name": " ",
+            "text": "选择了另一条道路的话――",
+            "choice_data_list": [
+                "呐、往昔……你……――",
+                "呐、往昔……你……――"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……呐……训练员先生。您……"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……不，这样就好。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……没事的。\n请您，好好地睡吧……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "就是这里，训练员先生。\n……我们到了。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "请充分地、\n好好地犒劳下自己吧……。"
+        },
+        {
+            "name": " "
+        },
+        {
+            "name": " ",
+            "text": "――回过神来，我已来到房间里。\n身着浴衣的爱如往昔就站在身旁……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "啊，训练员先生……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "您现在感觉如何？",
+            "choice_data_list": [
+                "有点……累了……"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……毕竟这趟旅途很漫长啊。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "我现在给您打开窗户吧。\n今晚的星星可漂亮啦……――"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "您看……\n感觉怎么样？",
+            "choice_data_list": [
+                "朦朦胧胧的……不太看得清……"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……唔。\n……很美的，非常美。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "就像在看我奔跑时的，\n您的目光一样闪亮……。",
+            "choice_data_list": [
+                "呐往昔……",
+                "呐往昔……"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "什么事？",
+            "choice_data_list": [
+                "下一场……你打算参加哪个比赛？"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……！",
+            "choice_data_list": [
+                "爱如往昔……值得被更多地爱……"
+            ]
+        },
+        {
+            "name": " ",
+            "text": "我想让她的轨迹，更长久地延续下去。\n我想让她的名字，为更多的人所知。\n然后――",
+            "choice_data_list": [
+                "我想和你……一直跑下去……",
+                "我想和你……一直跑下去……"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "…………。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……呐，训练员先生。\n您刚才想问我的问题，我想听您继续说下去。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "我……什么？",
+            "choice_data_list": [
+                "……你，选择了“这里”……",
+                "……你，选择了“这里”……"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……嗯。",
+            "choice_data_list": [
+                "幸福吗？"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……啊。",
+            "choice_data_list": [
+                "我一直……一直都很幸福啊",
+                "我一直……一直都很幸福啊"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "训练员先生。\n……我来帮您，擦干头发吧。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "请过来，这边……。"
+        },
+        {
+            "name": " ",
+            "text": "――困意再度加深。\n界限开始变得暧昧……。",
+            "choice_data_list": [
+                "往昔……你……",
+                "往昔……你……"
+            ]
+        },
+        {
+            "name": " ",
+            "text": "――这时候。\n我的脸上，感到一丝冰凉。",
+            "choice_data_list": [
+                "往昔……？"
+            ]
+        },
+        {
+            "name": "爱如往昔",
+            "text": "……呜、……对不起。\n头发、还……没有擦干。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "嗯。\n我非常……非常的、幸福。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "而且――从今往后。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "无论是以何种形式，\n我都一定会……陪在您身旁。"
+        },
+        {
+            "name": "爱如往昔",
+            "text": "我很幸福。真的……\n――非常幸福……。"
+        },
+        {
+            "name": " ",
+            "text": "那一刻，我感受到了与爱如往昔之间\n无可替代的羁绊……。"
+        }
+    ],
+    "Title": "温泉旅行",
+    "TextBlockList": [
+        {
+            "Name": "爱如往昔",
+            "Text": "训练员。\n……你还记得吗？",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "之前、抽奖的时候……\n我们抽到了『温泉旅行券』。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "当时你没给出的答复……\n现在、能告诉我吗？",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "――现在是什么时候、什么时候是现在。\n我早已分不清。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "但有一件事情能够确认……\n爱如往昔她、就在这里。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "――训练员。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "你没事吧？",
+            "ChoiceDataList": [
+                "……这里是……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "大巴就快到了。\n请再稍微等一下。",
+            "ChoiceDataList": [
+                "――我做了一个梦……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……啊啦。\n梦到了什么呢？",
+            "ChoiceDataList": [
+                "梦到了……和你邂逅的时候……",
+                "梦到了……和你邂逅的时候……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "…………。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "梦里的我、\n是什么样子的啊？",
+            "ChoiceDataList": [
+                "非常的……可怕……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……――",
+            "ChoiceDataList": [
+                "但是――又那么的……美丽……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……训练员。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "――在模糊的意识中、记忆变得朦胧。\n但是、无论是哪段回忆……都是那么的、\n震撼、刺激……让我心中、充满了幸福。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "但是……唯有一件事――",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "我、今后……\n还要参赛。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "现在回想起来……倘若、那个时候、\n在她打算完全释放本能、\n继续跑下去的那个时候――",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "选择了另一条道路的话――",
+            "ChoiceDataList": [
+                "你说、往昔……你……――",
+                "你说、往昔……你……――"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……那个……你。就是……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……不、这样就好。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……没事的。\n请好好地、休息吧……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "就是这里、训练员。\n……我们到了。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "请充分地、\n好好地犒劳下自己吧……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "入浴中……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "――回过神来、我已来到房间里。\n身着浴衣的爱如往昔就站在身旁……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "啊、训练员……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "现在感觉如何？",
+            "ChoiceDataList": [
+                "感觉……好累……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……毕竟这趟旅途很漫长啊。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "我现在给你打开窗户吧。\n今晚的星星可漂亮啦……――",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "你看……\n怎么样？",
+            "ChoiceDataList": [
+                "朦朦胧胧的……不太看得清……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……呜。\n……非常、漂亮哦。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "就像是在看我奔跑时的、\n你的目光一样闪亮……。",
+            "ChoiceDataList": [
+                "呐、往昔……",
+                "呐、往昔……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "什么事？",
+            "ChoiceDataList": [
+                "下一场……你打算参加哪个比赛？"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……！",
+            "ChoiceDataList": [
+                "爱如往昔……应该得到更多的爱……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "我想让她的轨迹、更长久地延续下去。\n我想让她的名字、为更多的人所知。\n然后――",
+            "ChoiceDataList": [
+                "我想和你……跑遍天涯海角……",
+                "我想和你……跑遍天涯海角……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "…………。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……呐、训练员。\n你刚才想问我的问题是什么。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "我……什么？",
+            "ChoiceDataList": [
+                "……你、选择了“这里”……",
+                "……你、选择了“这里”……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……是的。",
+            "ChoiceDataList": [
+                "幸福吗？"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……。",
+            "ChoiceDataList": [
+                "我一直……一直都很幸福啊",
+                "我一直……一直都很幸福啊"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "训练员。\n……我来帮你弄干头发吧。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "请过来、这边……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "――困意开始席卷而来。\n界限开始变得暧昧……。",
+            "ChoiceDataList": [
+                "往昔……你……",
+                "往昔……你……"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "――这时候。\n我的脸颊上、感到一丝冰凉。",
+            "ChoiceDataList": [
+                "往昔……？"
+            ],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "……呜、……不好意思。\n头发、有点……难干。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "是的。\n我非常……非常地、幸福。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "而且――从今往后。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "无论是以何种形式、\n我都会……陪在你的身旁。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "爱如往昔",
+            "Text": "我很幸福。真的……\n――非常幸福……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        },
+        {
+            "Name": "",
+            "Text": "那一刻、\n我感受到了与爱如往昔之间\n无可替代的羁绊……。",
+            "ChoiceDataList": [],
+            "ColorTextInfoList": []
+        }
+    ]
 }
